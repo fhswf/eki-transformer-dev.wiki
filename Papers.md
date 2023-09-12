@@ -25,3 +25,12 @@ _its hard to quantize GPT-2 and similar decoder based models. Ideas for preventi
 arxiv.org 2022 [Link](https://arxiv.org/pdf/2211.16912.pdf)\
 Qualcomm AI Research, Minseop Park, Jaeseong You, Markus Nagel, Simyung Chang
 
+Understanding the Difficulty of Training Transformers\
+aclanthology.org [Link](https://aclanthology.org/2020.emnlp-main.463.pdf)\
+Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing, pages 5747–5763,
+November 16–20, 2020\
+Microsoft Research, Liyuan Liu, Xiaodong Liu, Jianfeng Gao, Weizhu Chen, Jiawei Han
+
+Compression of Generative Pre-trained Language Models via Quantization\
+arxiv.org 2022 [Link](https://arxiv.org/pdf/2203.10705.pdf)\
+Chaofan Tao, Lu Hou, Wei Zhang, Lifeng Shang, Xin Jiang, Qun Liu, Ping Luo, Ngai Wong
