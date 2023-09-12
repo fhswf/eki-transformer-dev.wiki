@@ -1,15 +1,27 @@
 ## Collection of research papers
 
 Sparsity in Deep Learning: Pruning and growth for efficient
-inference and training in neural networks
-arxiv.org 2021 [Link](https://arxiv.org/pdf/2102.00554.pdf)
+inference and training in neural networks\
+arxiv.org 2021 [Link](https://arxiv.org/pdf/2102.00554.pdf)\
 TORSTEN HOEFLER, et al.
 
 Funnel-Transformer: Filtering out Sequential
-Redundancy for Efficient Language Processing
-arxiv.org 2020 [Link](https://arxiv.org/pdf/2006.03236.pdf)
+Redundancy for Efficient Language Processing\
+arxiv.org 2020 [Link](https://arxiv.org/pdf/2006.03236.pdf)\
 Google AI Brain Team, Zihang Dai, et al.
 
-Training Compute-Optimal Large Language Models
-arxiv.org 2020 [Link](https://arxiv.org/pdf/2203.15556.pdf)
-DeepMind, Jordan Hoffmann★, Sebastian Borgeaud★, Arthur Mensch, et al.
+Training Compute-Optimal Large Language Models\
+_Chinchilla, training with smaller models and more data_\
+arxiv.org 2020 [Link](https://arxiv.org/pdf/2203.15556.pdf)\
+DeepMind, Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al.
+
+RoBERTa: A Robustly Optimized BERT Pretraining Approach\
+_An essay about the importance of pretraining when compressing models_\
+arxiv.org 2019 [Link](https://arxiv.org/pdf/1907.11692.pdf)\
+Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, et al.
+
+Quadapter: Adapter for GPT-2 Quantization\
+_its hard to quantize GPT-2 and similar decoder based models. Ideas for preventing overfitting for finetuning_\
+arxiv.org 2022 [Link](https://arxiv.org/pdf/2211.16912.pdf)\
+Qualcomm AI Research, Minseop Park, Jaeseong You, Markus Nagel, Simyung Chang
+
