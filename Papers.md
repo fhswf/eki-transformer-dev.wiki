@@ -39,3 +39,8 @@ Train Large, Then Compress:\
 Rethinking Model Size for Efficient Training and Inference of Transformers\
 arxiv.org 2020 [Link](https://arxiv.org/pdf/2002.11794.pdf)\
 Zhuohan Li, Eric Wallace, Sheng Shen, Kevin Lin, et al.
+
+Hardware Acceleration of Fully Quantized BERT for
+Efficient Natural Language Processing \
+arxiv.org 2021 [Link](https://arxiv.org/pdf/2103.02800.pdf)
+Zejian Liu, Gang Li, Jian Cheng
