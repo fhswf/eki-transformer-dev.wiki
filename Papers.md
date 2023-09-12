@@ -34,3 +34,8 @@ Microsoft Research, Liyuan Liu, Xiaodong Liu, Jianfeng Gao, Weizhu Chen, Jiawei 
 Compression of Generative Pre-trained Language Models via Quantization\
 arxiv.org 2022 [Link](https://arxiv.org/pdf/2203.10705.pdf)\
 Chaofan Tao, Lu Hou, Wei Zhang, Lifeng Shang, Xin Jiang, Qun Liu, Ping Luo, Ngai Wong
+
+Train Large, Then Compress:\
+Rethinking Model Size for Efficient Training and Inference of Transformers\
+arxiv.org 2020 [Link](https://arxiv.org/pdf/2002.11794.pdf)\
+Zhuohan Li, Eric Wallace, Sheng Shen, Kevin Lin, et al.
