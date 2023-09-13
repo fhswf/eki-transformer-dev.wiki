@@ -9,6 +9,10 @@ General Language Understanding Evaluation (**GLUE**)\
 
 ## General language capabilities and multipurpose benchmarks
 
+**RACE**: Large-scale ReAding Comprehension Dataset From Examinations
+_NLU + QA, Understanding and reasoning_ 
+2017 [Paper](https://arxiv.org/abs/1704.04683)
+
 ## Question answering 
 
 Stanford Question Answering Dataset (**SQuAD**)\
