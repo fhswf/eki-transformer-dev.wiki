@@ -1,0 +1,39 @@
+# Natural Language and Text-Based 
+
+## Basic Benchmarks
+General Language Understanding Evaluation (**GLUE**)\
+[Homepage](https://gluebenchmark.com/)
+[Paper](https://openreview.net/pdf?id=rJ4km2R5t7)
+[Github](https://github.com/nyu-mll/GLUE-baselines)
+
+## General language capabilities and multipurpose benchmarks
+
+## Question answering 
+
+Stanford Question Answering Dataset (**SQuAD**)\
+[Homepage](https://rajpurkar.github.io/SQuAD-explorer/)\
+arxiv.org [SQuAD 1](https://arxiv.org/abs/1806.03822) [SQuAD 2](https://arxiv.org/abs/1606.05250) 
+
+
+## Natural Language Understanding
+
+## Natural Language Generation
+
+**GLGE**: A New General Language Generation Evaluation Benchmark\
+_Natural Language Generation, 24 Taks 3 Difficulties; contains MASS, BART, and Prophet-Net Baselines_\
+arxiv.org 2021 [Link](https://arxiv.org/pdf/2011.11928.pdf)\
+Microsoft Research, College of Computer Science Sichuan University, Dayiheng Liu, et al.\
+Public Repository and guide [https://microsoft.github.io/glge/](https://microsoft.github.io/glge/)
+
+BERTSCORE: EVALUATING TEXT GENERATION WITH BERT\
+_automatic evaluation metric for text generation_\
+[Cite Link](https://openreview.net/forum?id=SkeHuCVFDr&ref=ruder.io)[Paper](https://openreview.net/pdf?id=SkeHuCVFDr)[Github](https://github.com/Tiiiger/bert_score)
+
+## Common reasoning
+**SWAG**: A Large-Scale Adversarial Dataset for Grounded Commonsense Inference\
+_Situations With Adversarial Generations_\
+[Homepage](https://rowanzellers.com/swag/) [Paper](https://arxiv.org/abs/1808.05326)
+
+**HellaSwag**: Can a Machine Really Finish Your Sentence?\
+_Like SWAG but  harder_\
+[Homepage](https://rowanzellers.com/hellaswag/) 2019 [Paper](https://arxiv.org/abs/1905.07830)
