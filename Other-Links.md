@@ -1,6 +1,6 @@
 ## Collection of tools, libraries and other stuff 
 
-## Blogs and Tutorials
+## Blogs, Guides, Tutorials and Examples
 [paperswithcode nlp](https://paperswithcode.com/area/natural-language-processing)
 
 ## News, reports and Articles
