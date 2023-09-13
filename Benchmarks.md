@@ -14,6 +14,9 @@ Stanford Question Answering Dataset (**SQuAD**)\
 [Homepage](https://rajpurkar.github.io/SQuAD-explorer/)\
 arxiv.org [SQuAD 1](https://arxiv.org/abs/1806.03822) [SQuAD 2](https://arxiv.org/abs/1606.05250) 
 
+PAQ: 65 Million Probably-Asked Questions and What You Can Do With Them
+_Dataset and Benchmark in one, coould be useful to fine tune QA/CBQA Models_
+[Paper](https://arxiv.org/abs/2102.07033?ref=ruder.io)
 
 ## Natural Language Understanding
 
@@ -25,7 +28,7 @@ arxiv.org 2021 [Link](https://arxiv.org/pdf/2011.11928.pdf)\
 Microsoft Research, College of Computer Science Sichuan University, Dayiheng Liu, et al.\
 Public Repository and guide [https://microsoft.github.io/glge/](https://microsoft.github.io/glge/)
 
-BERTSCORE: EVALUATING TEXT GENERATION WITH BERT\
+**BERTSCORE**: Evaluating text generation with BERT\
 _automatic evaluation metric for text generation_\
 [Cite Link](https://openreview.net/forum?id=SkeHuCVFDr&ref=ruder.io)[Paper](https://openreview.net/pdf?id=SkeHuCVFDr)[Github](https://github.com/Tiiiger/bert_score)
 
