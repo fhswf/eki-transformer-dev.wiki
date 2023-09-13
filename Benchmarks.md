@@ -15,8 +15,11 @@ Stanford Question Answering Dataset (**SQuAD**)\
 [Homepage](https://rajpurkar.github.io/SQuAD-explorer/)\
 arxiv.org [SQuAD 1](https://arxiv.org/abs/1806.03822) [SQuAD 2](https://arxiv.org/abs/1606.05250) 
 
-PAQ: 65 Million Probably-Asked Questions and What You Can Do With Them
-_Dataset and Benchmark in one, coould be useful to fine tune QA/CBQA Models_
+Microsoft **NewsQS**\
+[Homepage](https://www.microsoft.com/en-us/research/project/newsqa-dataset/) [Paper](https://www.microsoft.com/en-us/research/publication/newsqa-machine-comprehension-dataset/)[Github](https://github.com/Maluuba/newsqa)
+
+PAQ: 65 Million Probably-Asked Questions and What You Can Do With Them\
+_Dataset and Benchmark in one, coould be useful to fine tune QA/CBQA Models_\
 [Paper](https://arxiv.org/abs/2102.07033?ref=ruder.io)
 
 ## Natural Language Understanding
