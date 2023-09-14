@@ -20,7 +20,7 @@ _NLU + QA, Understanding and reasoning_
 2017 [Paper](https://arxiv.org/abs/1704.04683)
 
 **BIG-bench** \
-_Collection of many NLP tasks_
+_Collection of many NLP tasks_\
 [Github](https://github.com/google/BIG-bench)
 
 **XTREME**: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalization\
