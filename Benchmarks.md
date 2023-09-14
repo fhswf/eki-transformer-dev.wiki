@@ -26,7 +26,13 @@ PAQ: 65 Million Probably-Asked Questions and What You Can Do With Them\
 _Dataset and Benchmark in one, coould be useful to fine tune QA/CBQA Models_\
 [Paper](https://arxiv.org/abs/2102.07033?ref=ruder.io)
 
-## Natural Language Understanding
+## Natural Language Inference
+
+The Stanford Natural Language Inference (**SNLI**) Corpus\
+[Homepage](https://nlp.stanford.edu/projects/snli/) [Paper](https://nlp.stanford.edu/pubs/snli_paper.pdf)\
+
+The Multi-Genre NLI Corpus\
+[Homepage](https://cims.nyu.edu/~sbowman/multinli/)\
 
 ## Natural Language Generation
 
