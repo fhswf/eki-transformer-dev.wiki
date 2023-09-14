@@ -90,7 +90,10 @@ _Like SWAG but  harder_\
 [Semantic Similarity](https://paperswithcode.com/task/semantic-similarity)\
 [Semantic Parsing](https://paperswithcode.com/task/semantic-parsing)\
 [Semantic Textual Similarity](https://paperswithcode.com/task/semantic-textual-similarity)\
-
-
-
-
+[question-answering](https://paperswithcode.com/task/question-answering)\
+[natural-language-understanding](https://paperswithcode.com/task/natural-language-understanding)\
+[reading-comprehension](https://paperswithcode.com/task/reading-comprehension)\
+[natural-language-inference](https://paperswithcode.com/task/natural-language-inference)\
+[sentiment-analysis](https://paperswithcode.com/task/sentiment-analysis)\
+[language-modelling](https://paperswithcode.com/task/language-modelling)\
+[text-classification](https://paperswithcode.com/task/text-classification)
