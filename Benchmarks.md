@@ -19,6 +19,9 @@ General Language Understanding Evaluation (**GLUE**)\
 _NLU + QA, Understanding and reasoning_ 
 2017 [Paper](https://arxiv.org/abs/1704.04683)
 
+**XTREME**: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalization\
+[Github](https://github.com/google-research/xtreme)
+
 ## Question answering 
 
 Stanford Question Answering Dataset (**SQuAD**)\
