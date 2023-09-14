@@ -1,4 +1,3 @@
-# Natural Language and Text-Based 
 [Huggingface Leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard)
 
 ## Tools and other things
