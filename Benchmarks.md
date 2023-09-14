@@ -1,4 +1,5 @@
 [Huggingface Leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard)
+[Papers with Code about all NLP tasks](https://paperswithcode.com/area/natural-language-processing)
 
 ## Tools and other things
 MLPerf™ Inference Benchmark Suite
