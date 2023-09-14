@@ -2,3 +2,9 @@
 [FINN-hls4ml Guidelines for Quantization-Aware Training](https://docs.google.com/document/d/1hE7oepZu-b1FO1lztoxUzjMRMjhrB-IgsuK4ZheOvMs/edit#heading=h.p4f2r24dtjq)
 
 [Medium Blog about GPT-2 Optimization](https://rowlando13.medium.com/everything-gpt-2-6-optimizations-19cb59e8bd7)
+
+
+## Papers
+
+[quantization-and-training-of-neural-networks](https://paperswithcode.com/paper/quantization-and-training-of-neural-networks)\
+[fasttextzip-compressing-text-classification](https://paperswithcode.com/paper/fasttextzip-compressing-text-classification)
