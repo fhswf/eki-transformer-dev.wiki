@@ -44,17 +44,17 @@ _Dataset and Benchmark in one, coould be useful to fine tune QA/CBQA Models_\
 ## Natural Language Inference
 
 The Stanford Natural Language Inference (**SNLI**) Corpus\
-[Homepage](https://nlp.stanford.edu/projects/snli/) [Paper](https://nlp.stanford.edu/pubs/snli_paper.pdf)\
+[Homepage](https://nlp.stanford.edu/projects/snli/) [Paper](https://nlp.stanford.edu/pubs/snli_paper.pdf)
 
 The Multi-Genre NLI Corpus\
-[Homepage](https://cims.nyu.edu/~sbowman/multinli/)\
+[Homepage](https://cims.nyu.edu/~sbowman/multinli/)
 
 Hey might have annotation artifacts and bias in their labeling: \
 [Annotation Artifacts in Natural Language Inference Data](https://arxiv.org/pdf/1803.02324.pdf)
 
 ## Natural Language Generation
 **GEM** is a benchmark environment for Natural Language Generation with a focus on its Evaluation\
-[Homepage](https://gem-benchmark.com/)\
+[Homepage](https://gem-benchmark.com/)
 
 **GLGE**: A New General Language Generation Evaluation Benchmark\
 _Natural Language Generation, 24 Taks 3 Difficulties; contains MASS, BART, and Prophet-Net Baselines_\
