@@ -34,6 +34,9 @@ The Stanford Natural Language Inference (**SNLI**) Corpus\
 The Multi-Genre NLI Corpus\
 [Homepage](https://cims.nyu.edu/~sbowman/multinli/)\
 
+Hey might have annotation artifacts and bias in their labeling: \
+[Annotation Artifacts in Natural Language Inference Data](https://arxiv.org/pdf/1803.02324.pdf)
+
 ## Natural Language Generation
 
 **GLGE**: A New General Language Generation Evaluation Benchmark\
