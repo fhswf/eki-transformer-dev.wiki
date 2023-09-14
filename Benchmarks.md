@@ -75,7 +75,7 @@ _Like SWAG but  harder_\
 
 ## POS-Tagging
 
-[**Stanford typed dependencies manual**](https://downloads.cs.stanford.edu/nlp/software/dependencies_manual.pdf)\
+[**Stanford typed dependencies manual**](https://downloads.cs.stanford.edu/nlp/software/dependencies_manual.pdf)
 
 **Penn-Treebank**\
-[Papers with Code](https://paperswithcode.com/dataset/penn-treebank), [Kaggle](https://www.kaggle.com/datasets/nltkdata/penn-tree-bank)\
+[Papers with Code](https://paperswithcode.com/dataset/penn-treebank), [Kaggle](https://www.kaggle.com/datasets/nltkdata/penn-tree-bank)
