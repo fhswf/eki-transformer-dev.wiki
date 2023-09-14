@@ -72,3 +72,10 @@ _Situations With Adversarial Generations_\
 **HellaSwag**: Can a Machine Really Finish Your Sentence?\
 _Like SWAG but  harder_\
 [Homepage](https://rowanzellers.com/hellaswag/) 2019 [Paper](https://arxiv.org/abs/1905.07830)
+
+## POS-Tagging
+
+[**Stanford typed dependencies manual**](https://downloads.cs.stanford.edu/nlp/software/dependencies_manual.pdf)\
+
+**Penn-Treebank**\
+[Papers with Code](https://paperswithcode.com/dataset/penn-treebank), [Kaggle](https://www.kaggle.com/datasets/nltkdata/penn-tree-bank)\
