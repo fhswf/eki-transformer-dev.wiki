@@ -6,6 +6,9 @@ MLPerf™ Inference Benchmark Suite
 
 Beta Version [ExplainaBoard](https://github.com/neulab/ExplainaBoard)
 
+Beyond Accuracy: Behavioral Testing of NLP Models with CheckList\
+[Homepage](https://aclanthology.org/2020.acl-main.442/), [paper](https://aclanthology.org/2020.acl-main.442.pdf), [papers with code](https://paperswithcode.com/paper/beyond-accuracy-behavioral-testing-of-nlp)
+
 ## Basic Benchmarks
 General Language Understanding Evaluation (**GLUE**)\
 [Homepage](https://gluebenchmark.com/)
