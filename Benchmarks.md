@@ -19,6 +19,10 @@ General Language Understanding Evaluation (**GLUE**)\
 _NLU + QA, Understanding and reasoning_ 
 2017 [Paper](https://arxiv.org/abs/1704.04683)
 
+**BIG-bench** \
+_Collection of many NLP tasks_
+[Github](https://github.com/google/BIG-bench)
+
 **XTREME**: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalization\
 [Github](https://github.com/google-research/xtreme)
 
@@ -47,6 +51,8 @@ Hey might have annotation artifacts and bias in their labeling: \
 [Annotation Artifacts in Natural Language Inference Data](https://arxiv.org/pdf/1803.02324.pdf)
 
 ## Natural Language Generation
+**GEM** is a benchmark environment for Natural Language Generation with a focus on its Evaluation\
+[Homepage](https://gem-benchmark.com/)\
 
 **GLGE**: A New General Language Generation Evaluation Benchmark\
 _Natural Language Generation, 24 Taks 3 Difficulties; contains MASS, BART, and Prophet-Net Baselines_\
