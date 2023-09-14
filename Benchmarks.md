@@ -83,3 +83,14 @@ _Like SWAG but  harder_\
 **Penn-Treebank**\
 [Papers with Code](https://paperswithcode.com/dataset/penn-treebank), [Kaggle](https://www.kaggle.com/datasets/nltkdata/penn-tree-bank), 
 [Leaderboard](https://paperswithcode.com/sota/language-modelling-on-penn-treebank-word)
+
+## Papers with Code Benchmarks and References
+[Low Resource Named Entity Recognition](https://paperswithcode.com/task/low-resource-named-entity-recognition)\
+[Dependency Parsing](https://paperswithcode.com/task/dependency-parsing)\
+[Semantic Similarity](https://paperswithcode.com/task/semantic-similarity)\
+[Semantic Parsing](https://paperswithcode.com/task/semantic-parsing)\
+[Semantic Textual Similarity](https://paperswithcode.com/task/semantic-textual-similarity)\
+
+
+
+
