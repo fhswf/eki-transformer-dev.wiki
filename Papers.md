@@ -4,6 +4,7 @@ BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
 arxiv.org 2019 [Link](https://arxiv.org/abs/1810.04805)
 
 TinyBERT\
+_knowledge destillation of BERT_
 arxiv.org 2019 [Link](https://arxiv.org/abs/1909.10351)
 
 Sparsity in Deep Learning: Pruning and growth for efficient
