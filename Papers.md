@@ -62,3 +62,6 @@ arxiv.org 2022 [Link](https://arxiv.org/abs/2212.09720)
 
 LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale\
 arxiv.org 2022 [Link](https://arxiv.org/abs/2208.07339)
+
+QLora\
+arxiv.org 2023 [Link](https://arxiv.org/abs/2305.14314)
