@@ -56,3 +56,4 @@ ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators\
 _Alternative to Mask Language Modeling(MLM)_\
 arxiv.org 2020 [Link](https://arxiv.org/abs/2003.10555)\
 Kevin Clark, Minh-Thang Luong, Quoc V. Le, Christopher D. Manning
+
