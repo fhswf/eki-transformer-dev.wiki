@@ -65,3 +65,7 @@ arxiv.org 2022 [Link](https://arxiv.org/abs/2208.07339)
 
 QLora\
 arxiv.org 2023 [Link](https://arxiv.org/abs/2305.14314)
+
+I-BERT: Integer-only BERT Quantization\
+_Quantization technics for layernorm softmax and gelu_\
+arxiv.org 2021 [Link](https://arxiv.org/abs/2101.01321)
