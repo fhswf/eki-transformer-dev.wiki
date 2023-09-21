@@ -45,7 +45,7 @@ Efficient Natural Language Processing \
 arxiv.org 2021 [Link](https://arxiv.org/pdf/2103.02800.pdf)
 Zejian Liu, Gang Li, Jian Cheng
 
-ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators
-_Alternative to Mask Language Modeling(MLM)_
-arxiv.org 2020 [Link](https://arxiv.org/abs/2003.10555)
+ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators\
+_Alternative to Mask Language Modeling(MLM)_\
+arxiv.org 2020 [Link](https://arxiv.org/abs/2003.10555)\
 Kevin Clark, Minh-Thang Luong, Quoc V. Le, Christopher D. Manning
