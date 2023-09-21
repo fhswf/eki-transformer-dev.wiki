@@ -59,3 +59,6 @@ Kevin Clark, Minh-Thang Luong, Quoc V. Le, Christopher D. Mnning
 
 The case for 4-bit precision: k-bit Inference Scaling Laws\
 arxiv.org 2022 [Link](https://arxiv.org/abs/2212.09720)
+
+LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale\
+arxiv.org 2022 [Link](https://arxiv.org/abs/2208.07339)
