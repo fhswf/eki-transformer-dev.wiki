@@ -55,5 +55,7 @@ Zejian Liu, Gang Li, Jian Cheng
 ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators\
 _Alternative to Mask Language Modeling(MLM)_\
 arxiv.org 2020 [Link](https://arxiv.org/abs/2003.10555)\
-Kevin Clark, Minh-Thang Luong, Quoc V. Le, Christopher D. Manning
+Kevin Clark, Minh-Thang Luong, Quoc V. Le, Christopher D. Mnning
 
+The case for 4-bit precision: k-bit Inference Scaling Laws\
+arxiv.org 2022 [Link](https://arxiv.org/abs/2212.09720)
