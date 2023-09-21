@@ -1,4 +1,7 @@
-## Collection of research papers
+## Collection of research paper
+
+BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\
+arxiv.org 2019 [Link](https://arxiv.org/abs/1810.04805)\
 
 Sparsity in Deep Learning: Pruning and growth for efficient
 inference and training in neural networks\
