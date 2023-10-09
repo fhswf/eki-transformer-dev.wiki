@@ -3,7 +3,7 @@
 
 [Medium Blog about GPT-2 Optimization](https://rowlando13.medium.com/everything-gpt-2-6-optimizations-19cb59e8bd7)
 
-
+[Repo transfomers-silicon-research, with lots of links]https://github.com/alimpk/transfomers-silicon-research
 ## Papers
 
 [quantization-and-training-of-neural-networks](https://paperswithcode.com/paper/quantization-and-training-of-neural-networks)\
