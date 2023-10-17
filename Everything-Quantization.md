@@ -6,8 +6,11 @@
 [Repo transfomers-silicon-research, with lots of links]https://github.com/alimpk/transfomers-silicon-research
 
 [PyTorch Quantization Guide] (https://pytorch.org/docs/stable/quantization.html)
+
 [PyTorch Quantization API Reference] (https://pytorch.org/docs/stable/quantization-support.html#quantization-api-reference)
+
 [Deploying Int8 QAT Models on GPU with TensorRT] (https://pytorch.org/TensorRT/_notebooks/vgg-qat.html)
+
 ## Papers
 
 [quantization-and-training-of-neural-networks](https://paperswithcode.com/paper/quantization-and-training-of-neural-networks)\
