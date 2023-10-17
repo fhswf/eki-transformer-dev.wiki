@@ -4,6 +4,10 @@
 [Medium Blog about GPT-2 Optimization](https://rowlando13.medium.com/everything-gpt-2-6-optimizations-19cb59e8bd7)
 
 [Repo transfomers-silicon-research, with lots of links]https://github.com/alimpk/transfomers-silicon-research
+
+[PyTorch Quantization Guide] (https://pytorch.org/docs/stable/quantization.html)
+[PyTorch Quantization API Reference] (https://pytorch.org/docs/stable/quantization-support.html#quantization-api-reference)
+[Deploying Int8 QAT Models on GPU with TensorRT] (https://pytorch.org/TensorRT/_notebooks/vgg-qat.html)
 ## Papers
 
 [quantization-and-training-of-neural-networks](https://paperswithcode.com/paper/quantization-and-training-of-neural-networks)\
