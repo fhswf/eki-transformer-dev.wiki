@@ -37,10 +37,9 @@ top_k: 200
 
 max_iters: ???
 
-
 out:
-  dir_name: 'energy_measurements' # name of the folder where results should be saved
-  save: True # if false will print results instead
+  path: null # path where the results should be saved to
+
 ```
 Most run options are already explained on the qtransform page. Check there for more info.
 
@@ -61,12 +60,16 @@ Set by default to 0. Preheating won't occur unless the number is greater than 0.
 #### max_new_tokens
 Set by default to 512. How many tokens should be generated per iteration during preheating.
 
-## Structure of results
-The first time the energy command is executed with the save parameter set as True,
-it will generate a top level folder with the name specified in the dir_name parameter.
-For each run (run referring to the execution of the energy command) a new folder with an incrementally increasing number starting at 1 will be created
-in the top level folder.
+### out
+#### path
+The path where the results should be saved to. **If not specified the results will be printed to console instead.**
 
+## Structure of results
+The first time the energy command is executed with a path specified,
+it will generate a run.txt, which keeps track of the current run (run referring here to the execution of the energy command).
+For each run a new folder with an incrementally increasing number starting at 1 will be created.
+
+Example structure of how the results are stored with run.out.path="/home/user/qtransform/energy_measurements"
 ```bash
 qtransform/
 ├── energy_measurements
@@ -80,7 +83,7 @@ qtransform/
 │   │   ├── ...
 │   │   └── ...
 │   ├── energy_averages.csv
-│   └── runs.txt # keeps track of which run folder to create next
+│   └── runs.txt
 │
 ...
 ```
@@ -88,8 +91,8 @@ qtransform/
 Saves for each iteration of the given dataset the measured energy and time for the specific datapoint
 
 ### run_cfg
-Saves the parameter configuration for the run
+Saves the run configuration
 
 ### energy_averages
-Saves for each run the per iteration average and total sum values
+Saves for each run the per iteration average and total sum of the measured energy and time
     
