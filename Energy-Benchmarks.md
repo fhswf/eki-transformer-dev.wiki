@@ -10,7 +10,7 @@ dataset loading is excluded from the measurements.
 
 # Energy Command
 ## Run Examples
-Example without special configurations:
+Example without any special configurations:
 ```bash
 qtransform run=energy model=EB_gpt_small_l1_h2 dataset=tsV2 tokenizer=tsV2 run.max_iters=1 wandb.enabled=False
 ```
@@ -49,12 +49,12 @@ The energy while idling is measured before any generation is done.
 
 The energy measured during idle time is scaled to match the generation duration and subtracted from the final results.
 This serves to approximate the energy consumed solely by the generation process,
-excluding background activity such as the operating system.
+excluding background activities such as the operating system.
 
 ### preheat
 Generation with the given dataset and model will be done before the actual measuring of energy
 during generation. 
-No energy is measured during preheating.
+This serves to warmup caches. No energy is measured during preheating. 
 #### max_iters
 Set by default to 0. Preheating won't occur unless the number is greater than 0.
 #### max_new_tokens
@@ -88,11 +88,15 @@ qtransform/
 ...
 ```
 ### energy_verbose
-Saves for each iteration of the given dataset the measured energy and time for the specific datapoint
+Saves for each iteration of the given dataset the measured energy in Joule and the time in seconds for the specific datapoint. The .csv file storing these values has the following header:
+| time(s) | cpu_energy(J) | gpu_energy(J) |
+|---------|----------------|----------------|
 
 ### run_cfg
 Saves the run configuration
 
 ### energy_averages
-Saves for each run the per iteration average and total sum of the measured energy and time
-    
+Saves for each run the per iteration averages and total sum of the measured energy in Joule, the time in seconds and the number of tokens. The .csv file storing these values has the following header:
+| run | total_time(s) | avg_time(s) | total_cpu_energy(J) | avg_cpu_energy(J) | total_gpu_energy(J) | avg_gpu_energy(J) | max_new_tokens |
+|-----|---------------|-------------|----------------------|-------------------|----------------------|-------------------|----------------|
+
