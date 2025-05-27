@@ -79,7 +79,27 @@ Checkpoint are loaded from the folder `qtransform/chkpts`.
 The Checkpoint is named with the following pattern:
 `YYYY-MM-DD_HH:MM:SS-<Random String><Model Name><Dataset Name>`.
 
-Checkpoints will be saved with torch save
+# Running Jobs on the PC2 Cluster
+
+The PC2 cluster uses [SLURM](https://upb-pc2.atlassian.net/wiki/spaces/PC2DOK/pages/1902952/Running+Compute+Jobs) to manage and execute compute jobs. 
+
+First, connect to the PC2 system by following the instructions [here](https://upb-pc2.atlassian.net/wiki/spaces/PC2DOK/pages/1903514/Access+and+Login). 
+
+After logging in, choose a suitable storage location. It is recommended to use the Parallel File System for Projects — more details on available file systems can be found [here](https://upb-pc2.atlassian.net/wiki/spaces/PC2DOK/pages/1901764/File+Systems). 
+An example path on `noctua2` might look like: `$PC2PFS/hpc-prf-ekiapp/paulw/`.
+
+Next, clone the project repository and enter the pc2 within the repo:
+```bash
+git clone https://github.com/fhswf/eki-transformer-dev.git
+cd eki-transformer-dev/pc2
+```
+
+Adjust the environment variables WANDB_API_KEY and WORK_HOME to your setup.
+Then select your script `eval apps/tinystack.sh`
+
+All SLURM job configurations are located in the apps directory. 
+
+To start a job, simply run `sbatch sbatch.sh`
 
 # Configuration
 qtransform uses multiple config files to define the model, dataset, tokenizer and other settings.
