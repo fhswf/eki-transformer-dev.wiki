@@ -51,6 +51,7 @@ WIP
 # Run
 ## run example
 `qtransform run=train model=tinystack dataset=tinystack run.epochs=1 run.max_iters=300 tokenizer=tinystack`
+
 `qtransform run=infer tokenizer=tinystack model.checkpoint=/home/paulweber/Code/qtransform-tinystack/qtransform/chkpts/2025-04-03_14_02_28-paltry-implementtinystacktinystack`
 
 ## run options
