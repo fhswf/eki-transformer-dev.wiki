@@ -46,7 +46,7 @@ qtransfrom uses wandb for logging.
 
 wandb is not optional on the main-branch at the moment.
 
-wandb can be disabled with `wandb.enabled=False` on the development-dominik-branch.
+wandb can be disabled with the run parameter `wandb.enabled=False` on the development-dominik-branch.
 
 WIP
 # Run
