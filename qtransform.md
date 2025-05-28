@@ -44,10 +44,11 @@ If you want to change settings or modify the code, you may have to do that insid
 # Wandb
 qtransfrom uses wandb for logging. 
 
-wandb is not optional at the moment.
+wandb is not optional on the main-branch at the moment.
+
+wandb can be disabled with `wandb.enabled=False` on the development-dominik-branch.
 
 WIP
-
 # Run
 ## run example
 `qtransform run=train model=tinystack dataset=tinystack run.epochs=1 run.max_iters=300 tokenizer=tinystack`
