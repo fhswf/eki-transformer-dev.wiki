@@ -24,11 +24,10 @@ qtransform run=energy model=EB_gpt_small_l1_h2 dataset=tsV2 tokenizer=tsV2 run.m
 ```yaml
 idle_time: 0 # higher idle time means slightly more accurate measurements
 
-# iterations and tokens to generate with given dataset to "preheat" the running device
+# iterations to generate with given dataset to "preheat" the running device
 # other generation options for preheating can't be changed via run configurations for now
 preheat:
   max_iters: 0
-  max_new_tokens: 512
 
 # generation configuration
 max_new_tokens: 512
@@ -39,12 +38,11 @@ max_iters: ???
 
 out:
   path: null # path where the results should be saved to
-
 ```
 Most run options are already explained on the qtransform page. Check there for more info.
 
 ### idle_time
-Set by default to 0. When idle_time is greater than 0, energy while the programm is idling is measured.
+Set by default to 0. When idle_time is greater than 0, energy while the program is idling is measured.
 The energy while idling is measured before any generation is done.
 
 The energy measured during idle time is scaled to match the generation duration and subtracted from the final results.
@@ -53,12 +51,10 @@ excluding background activities such as the operating system.
 
 ### preheat
 Generation with the given dataset and model will be done before the actual measuring of energy
-during generation. 
-This serves to warmup caches. No energy is measured during preheating. 
+during generation.
+This serves to warmup caches. 
 #### max_iters
 Set by default to 0. Preheating won't occur unless the number is greater than 0.
-#### max_new_tokens
-Set by default to 512. How many tokens should be generated per iteration during preheating.
 
 ### out
 #### path
