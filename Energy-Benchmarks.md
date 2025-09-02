@@ -53,15 +53,14 @@ This serves to load up the caches and reduce possible initialization costs of th
 #### max_iters
 Set by default to 0. Preheating won't occur unless the number is greater than 0.
 
+### batch_size
+The batch size, with which generation should run.
+
 ### out
 #### path
 The path where the results should be saved to. **If not specified the results will be printed to console instead.**
 
 ## Structure of results
-The first time the energy command is executed with a path specified,
-it will generate a run.txt, which keeps track of the current run (run referring here to the execution of the energy command).
-For each run a new folder with an incrementally increasing number starting at 1 will be created.
-
 Example structure of how the results are stored with run.out.path="/home/user/qtransform/energy_measurements"
 ```
 qtransform/
@@ -75,19 +74,18 @@ qtransform/
 │   ├── n
 │   │   ├── ...
 │   │   └── ...
-│   ├── energy_averages.csv
-│   └── runs.txt
+│   └── generation_energy_summary.csv
 ...
 ```
 ### energy_verbose
-Saves for each batch the measured energy in Joule and the time in seconds, start and end timestamp. The .csv file storing these values has the following header:
-| time(s) | cpu_energy(J) | gpu_energy(J) | start | end |
-|---------|----------------|----------------|---------|---------|
+Saves for each batch the measured energy in Joule and the time in seconds, start and end timestamp, alongside with the type ("idle", "preheat", "generation"). The type is for visualisation and filtering purposes. The .csv file storing these values has the following header:
+| time(s) | cpu_energy(J) | gpu_energy(J) | start | end | type |
+|---------|----------------|----------------|---------|---------|---------|
 
-### energy_averages
-Saves for each run the per batch averages and total sum of the measured energy in Joule, the time in seconds and the number of tokens. The .csv file storing these values has the following header:
+### generation_energy_summary.csv
+Saves for each run the per batch averages and total sum of the measured energy in Joule, the time in seconds and the number of tokens. These values are only from the "generation" type. The .csv file storing these values has the following header:
 | run | total_time(s) | avg_time(s) | total_cpu_energy(J) | avg_cpu_energy(J) | total_gpu_energy(J) | avg_gpu_energy(J) | total_tokens | avg_tokens | batch_size |
 |-----|---------------|-------------|----------------------|-------------------|----------------------|-------------------|----------------|----------------|----------------|
 
 ### run_cfg
-Saves the run configuration
+Stores the parameters, with which the benchmark was executed.
