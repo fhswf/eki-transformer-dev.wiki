@@ -4,7 +4,6 @@ Due to how zeus and our implementation of energy measurements work, [root privil
 GPU measurements can be done without any additional privileges.
 
 The measurements are performed by defining a starting window before and an ending window after the generation process using a given model.
-The model receives a dataset and begins generation for each data point in an iterative manner.
 Since the measurement window only covers the generation phase,
 dataset loading is excluded from the measurements. 
 
@@ -24,16 +23,17 @@ qtransform run=energy model=EB_gpt_small_l1_h2 dataset=tsV2 tokenizer=tsV2 run.m
 ```yaml
 idle_time: 0
 
-# iterations to generate with given dataset to "preheat" the running device
 preheat:
-  max_iters: 0
+  data_points: 0
 
 # generation configuration
 max_new_tokens: 512
 temperature: 0.7
 top_k: 200
 
-max_iters: ???
+data_points: ???
+
+batch_size: 1
 
 out:
   path: null # path where the results should be saved to
@@ -47,9 +47,9 @@ The energy while idling is measured before any generation is done.
 The energy measured during idle time is intended to be used to see the spike from idling to preheating/generation. This is useful for visualization purposes.
 
 ### preheat
-Generation with the given dataset and model will be done before the actual measuring of energy
+Generation with the given model will be done before the actual measuring of energy
 during generation.
-This serves to warmup caches. 
+This serves to load up the caches and reduce possible initialization costs of the inference device. 
 #### max_iters
 Set by default to 0. Preheating won't occur unless the number is greater than 0.
 
@@ -75,13 +75,19 @@ qtransform/
 │   ├── n
 │   │   ├── ...
 │   │   └── ...
-│
+│   ├── energy_averages.csv
+│   └── runs.txt
 ...
 ```
 ### energy_verbose
-Saves for each iteration of the given dataset the measured energy in Joule and the time in seconds, start and end timestamp for the specific datapoint. The .csv file storing these values has the following header:
+Saves for each batch the measured energy in Joule and the time in seconds, start and end timestamp. The .csv file storing these values has the following header:
 | time(s) | cpu_energy(J) | gpu_energy(J) | start | end |
 |---------|----------------|----------------|---------|---------|
+
+### energy_averages
+Saves for each run the per batch averages and total sum of the measured energy in Joule, the time in seconds and the number of tokens. The .csv file storing these values has the following header:
+| run | total_time(s) | avg_time(s) | total_cpu_energy(J) | avg_cpu_energy(J) | total_gpu_energy(J) | avg_gpu_energy(J) | total_tokens | avg_tokens | batch_size |
+|-----|---------------|-------------|----------------------|-------------------|----------------------|-------------------|----------------|----------------|----------------|
 
 ### run_cfg
 Saves the run configuration
