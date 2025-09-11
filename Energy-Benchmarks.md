@@ -12,13 +12,19 @@ The data used is generated due to some limitations of the code structure. Howeve
 ## Run Examples
 Example without any special configurations:
 ```
-qtransform run=energy model=EB_gpt_small_l1_h2 dataset=tsV2 tokenizer=tsV2 run.data_points=1 run.preheat.data_points=1 wandb.enabled=False
+qtransform run=energy model=energy_bench dataset=tsV2 tokenizer=tsV2 run.data_points=1 run.preheat.data_points=1 wandb.enabled=False
 ```
 
 Example using run configurations for idle time and the maximum number of iterations:
 ```
-qtransform run=energy model=EB_gpt_small_l1_h2 dataset=tsV2 tokenizer=tsV2 run.data_points=10 run.idle_time=60 wandb.enabled=False
+qtransform run=energy model=energy_bench dataset=tsV2 tokenizer=tsV2 run.data_points=10 run.idle_time=60 wandb.enabled=False
 ```
+
+Complete example:
+```
+qtransform run=energy model=energy_bench dataset=tsV2 tokenizer=tsV2 model.cstr=MGPT-s256-t2048-l1-h2-e256-AReLU-NBatchNormTranspose-Plearned run.data_points=1000 run.preheat.data_points=5 run.idle_time=60 run.temperature=0.7 run.top_k=200 run.batch_size=1 run.max_new_tokens=256 run.out.path=/home/student/energy/gpt2-s256-t2048-l1-h2-e256 wandb.enabled=False
+```
+Note that model.cstr overwrites model.
 
 ## Run Options
 ```yaml
