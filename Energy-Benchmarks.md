@@ -68,14 +68,14 @@ The batch size, with which generation should run.
 The path where the results should be saved to. **If not specified the results will be printed to console instead.**
 
 ## Structure of results
-Example structure of how the results are stored with run.out.path="/home/user/qtransform/energy_measurements" and multiple runs with batch sizes 1 and 2 and a max new token count of 256
+Example structure of how the results are stored with run.out.path="/home/user/qtransform/energy_measurements" and multiple runs with batch sizes 1 and 2, a max new token count of 256, a temperature of 0.7 and top k of 200:
 ```
 qtransform/
 ├── energy_measurements
-│   ├── batch-size1_token256
+│   ├── batch-size1_token256_temp0.7_top200
 │   │   ├── energy_verbose.csv
 │   │   └── run_cfg.txt
-│   ├── batch-size2_token256
+│   ├── batch-size2_token256_temp0.7_top200
 │   │   ├── energy_verbose.csv
 │   │   └── run_cfg.txt
 │   └── generation_energy_summary.csv
